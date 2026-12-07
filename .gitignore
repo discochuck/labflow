@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.labflow/
+backups/
+validation/
+integration.json
+integrate.py
+patch_bench.py
+status_init.py
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.tmp

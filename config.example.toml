@@ -1,0 +1,15 @@
+# Example Labflow configuration.
+# Copy to ~/.config/labflow/config.toml (or set LABFLOW_CONFIG) to enable
+# automatic Docker inference-router draining and restoration.
+
+router_enabled = false
+router_container = "my-llm-router"
+router_url = "http://127.0.0.1:8080"
+# Optional docker compose command used if the router command changed:
+# compose_cmd = ["docker", "compose", "-f", "/path/to/compose.yaml"]
+# compose_env = { MODEL_DIR = "/path/to/models" }
+# temporary_containers = ["my-temp-bench-container"]
+# models_dir = "/path/to/models"
+# Optional pluggable hooks for Ollama, vLLM, or systemd services:
+# pre_job_cmd = ["systemctl", "--user", "stop", "ollama.service"]
+# post_job_cmd = ["systemctl", "--user", "start", "ollama.service"]

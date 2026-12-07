@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labflow"
+version = "0.1.0"
+description = "Shared local GPU job queue, router recovery, and immutable experiment contracts (stdlib only)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+labflow = "labflow:main"
+
+[tool.setuptools]
+py-modules = ["labflow", "experiment", "promotion", "integrate", "patch_bench", "status_init"]
